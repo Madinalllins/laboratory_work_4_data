@@ -1,7 +1,7 @@
 """protect order data
 
 Revision ID: lab4_checks
-Revises: 
+Revises:
 Create Date: 2026-12-19 00:14:42.768275
 
 """
