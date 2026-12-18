@@ -21,12 +21,14 @@ LOGS = ROOT / "results"
 
 def guard():
     """Сбрасывать таблицы разрешено только в выделенной локальной базе."""
+    # Параметры URL не должны перенаправлять подключение в другую базу.
     url = engine.url
     if not (url.get_backend_name() == "postgresql" and url.host == "127.0.0.1"
-            and url.port == 55432 and url.database == "workshop" and url.username == "workshop"):
+            and url.port == 55432 and url.database == "workshop" and url.username == "workshop" and not url.query):
         raise RuntimeError("Разрешена только выделенная база workshop на 127.0.0.1:55432")
     with engine.connect() as conn:
-        assert conn.scalar(text("select current_database()")) == "workshop"
+        if conn.scalar(text("select current_database()")) != "workshop":
+            raise RuntimeError("Подключение к другой базе запрещено")
         print(conn.scalar(text("select version()")))
 
 
@@ -54,6 +56,7 @@ def original_bench(strategy, stock):
     name = "stock" if stock else "balance"
     output = run("race_stock.py" if stock else "race.py", log=f"{strategy}_{name}.log")
     pattern = r"прогон (\d+): успехов=(\d+) (?:stock|balance)=([\d.-]+) заказов=(\d+)"
+    # Зелёная строка стенда возможна даже при нуле успехов. Проверяем каждый опыт.
     rows = re.findall(pattern, output)
     assert len(rows) == 10, rows
     for index, (trial, successes, value, orders) in enumerate(rows, 1):
@@ -81,6 +84,7 @@ def detailed_bench(strategy, stock):
             session.query(Order).delete()
             session.execute(update(User).values(balance=initial))
             session.execute(update(Product).values(stock=1 if stock else 100))
+        # Два потока стартуют вместе, у каждого своя сессия и транзакция.
         barrier = Barrier(2)
 
         def buyer(uid):
@@ -99,7 +103,9 @@ def detailed_bench(strategy, stock):
         assert sorted(value for _, value in outcomes) == sorted(["ok", expected_error]), outcomes
         balances, products, orders = snapshot()
         assert len(orders) == 1
+        # Деньги должны списаться только у владельца единственного заказа.
         winner = orders[0][0]
+        assert (winner, "ok") in outcomes, (winner, outcomes)
         assert orders[0][1] == products[0][2] == Decimal("60.00")
         assert products[0][1] == (0 if stock else 99)
         for uid, balance in balances:
@@ -138,11 +144,12 @@ def rollback_checks(strategy):
     reset()
     before = snapshot()
 
+    # Искусственно прерываем INSERT и сравниваем состояние базы до и после ошибки.
     def fail_insert(conn, cursor, statement, parameters, context, executemany):
         if statement.lstrip().upper().startswith("INSERT INTO ORDERS"):
             raise RuntimeError("test: failure before order insertion")
 
-    # Сбой после списаний: проверяем откат обеих строк и отсутствие заказа.
+    # В режиме locking ORM может отправить INSERT раньше UPDATE при flush.
     event.listen(engine, "before_cursor_execute", fail_insert)
     try:
         with SessionLocal() as session:
@@ -182,6 +189,8 @@ def migrate():
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError("Проверки требуют включённых assert. Запустите без -O.")
     parser = argparse.ArgumentParser()
     parser.add_argument("action", choices=["check", "balance", "stock", "migrate", "all"])
     parser.add_argument("--strategy", choices=["locking", "atomic"], default="locking")

@@ -18,6 +18,7 @@ function Invoke-Lab {
 if ($Action -ne 'menu') { Invoke-Lab -LabArgs @($Action); exit }
 while ($true) {
     Write-Host @'
+WARNING: 2, 3, 4 and 6 recreate users, products and orders in workshop.
 1 - Check Python and PostgreSQL connection
 2 - Balance: SELECT FOR UPDATE
 3 - Balance: conditional UPDATE

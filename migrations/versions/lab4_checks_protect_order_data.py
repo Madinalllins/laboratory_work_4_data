@@ -16,11 +16,12 @@ depends_on = None
 
 
 def upgrade() -> None:
-    # Именованные CHECK запрещают невозможные отрицательные значения.
+    # CHECK проверяет значение строки. Два заказа при балансе 40 он не обнаружит.
     op.create_check_constraint("ck_users_balance_nonnegative", "users", "balance >= 0")
     op.create_check_constraint("ck_products_stock_nonnegative", "products", "stock >= 0")
 
 
 def downgrade() -> None:
+    # Откат снимает только эти ограничения, таблицы и записи остаются.
     op.drop_constraint("ck_products_stock_nonnegative", "products", type_="check")
     op.drop_constraint("ck_users_balance_nonnegative", "users", type_="check")

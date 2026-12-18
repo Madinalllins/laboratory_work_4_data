@@ -302,10 +302,7 @@ ORDER_STRATEGY, а все результаты и команды находят�
 
 В `services.py`: create_order — выбор стратегии и begin; _locking —
 with_for_update и проверки; _atomic — два UPDATE, RETURNING и исключение,
-которое приводит к откату. В текущей версии: строка 9 — create_order,
-14 — begin, 24 и 26 — блокировки, 50 — UPDATE склада с RETURNING,
-61 — условное списание денег, 68 — отказ с откатом резерва.
-После редактирования получить актуальные номера:
+которое приводит к откату. Поиск по именам функций в PowerShell:
 
 ```powershell
 Select-String -Path services.py -Pattern 'def create_order','with session.begin','def _locking','with_for_update','def _atomic','returning','raise InsufficientFundsError'

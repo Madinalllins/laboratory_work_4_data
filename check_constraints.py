@@ -6,6 +6,8 @@ from models import User, Product
 
 
 def main():
+    if not __debug__:
+        raise RuntimeError("Для проверки ограничений запустите Python без -O.")
     for model, field, constraint in (
         (User, User.balance, "ck_users_balance_nonnegative"),
         (Product, Product.stock, "ck_products_stock_nonnegative"),
@@ -15,6 +17,7 @@ def main():
             if row is None:
                 raise RuntimeError("Сначала заполните учебную базу через setup.py")
             row_id, before = row
+            # SELECT уже открыл транзакцию. Закрываем её перед пробной записью.
             conn.rollback()
             transaction = conn.begin()
             try:
@@ -33,6 +36,7 @@ def main():
             conn.rollback()
             transaction = conn.begin()
             try:
+                # Ноль допустим, когда продана последняя единица или потрачен весь баланс.
                 conn.execute(update(model).where(model.id == row_id).values({field.key: 0}))
                 assert conn.scalar(select(field).where(model.id == row_id)) == 0
             finally:
