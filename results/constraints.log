@@ -1,0 +1,4 @@
+PASS ck_users_balance_nonnegative: -1 rejected, rollback preserved 40.00, 0 accepted
+PASS ck_products_stock_nonnegative: -1 rejected, rollback preserved 99, 0 accepted
+
+STDERR:
