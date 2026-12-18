@@ -1,0 +1,232 @@
+[
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "InsufficientFundsError"
+      ],
+      [
+        1,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "40.00"
+      ],
+      [
+        2,
+        "100.00"
+      ]
+    ],
+    "stock": 99
+  }
+]

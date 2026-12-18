@@ -1,0 +1,86 @@
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+прогон 1: успехов=1 balance=40.00 заказов=1
+прогон 2: успехов=1 balance=40.00 заказов=1
+прогон 3: успехов=1 balance=40.00 заказов=1
+прогон 4: успехов=1 balance=40.00 заказов=1
+прогон 5: успехов=1 balance=40.00 заказов=1
+прогон 6: успехов=1 balance=40.00 заказов=1
+прогон 7: успехов=1 balance=40.00 заказов=1
+прогон 8: успехов=1 balance=40.00 заказов=1
+прогон 9: успехов=1 balance=40.00 заказов=1
+прогон 10: успехов=1 balance=40.00 заказов=1
+ИТОГ: ЗЕЛЁНЫЙ (везде 1 успех)
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PASS locking: 10 detailed balance trials
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup_stock: alice=1000, bob=1000, товар=60, stock=1 (последний)
+прогон 1: успехов=1 stock=0 заказов=1
+прогон 2: успехов=1 stock=0 заказов=1
+прогон 3: успехов=1 stock=0 заказов=1
+прогон 4: успехов=1 stock=0 заказов=1
+прогон 5: успехов=1 stock=0 заказов=1
+прогон 6: успехов=1 stock=0 заказов=1
+прогон 7: успехов=1 stock=0 заказов=1
+прогон 8: успехов=1 stock=0 заказов=1
+прогон 9: успехов=1 stock=0 заказов=1
+прогон 10: успехов=1 stock=0 заказов=1
+ИТОГ: ЗЕЛЁНЫЙ
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup_stock: alice=1000, bob=1000, товар=60, stock=1 (последний)
+PASS locking: 10 detailed stock trials
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PASS locking: missing entities, funds refusal, rollback after write failure
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+прогон 1: успехов=1 balance=40.00 заказов=1
+прогон 2: успехов=1 balance=40.00 заказов=1
+прогон 3: успехов=1 balance=40.00 заказов=1
+прогон 4: успехов=1 balance=40.00 заказов=1
+прогон 5: успехов=1 balance=40.00 заказов=1
+прогон 6: успехов=1 balance=40.00 заказов=1
+прогон 7: успехов=1 balance=40.00 заказов=1
+прогон 8: успехов=1 balance=40.00 заказов=1
+прогон 9: успехов=1 balance=40.00 заказов=1
+прогон 10: успехов=1 balance=40.00 заказов=1
+ИТОГ: ЗЕЛЁНЫЙ (везде 1 успех)
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PASS atomic: 10 detailed balance trials
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup_stock: alice=1000, bob=1000, товар=60, stock=1 (последний)
+прогон 1: успехов=1 stock=0 заказов=1
+прогон 2: успехов=1 stock=0 заказов=1
+прогон 3: успехов=1 stock=0 заказов=1
+прогон 4: успехов=1 stock=0 заказов=1
+прогон 5: успехов=1 stock=0 заказов=1
+прогон 6: успехов=1 stock=0 заказов=1
+прогон 7: успехов=1 stock=0 заказов=1
+прогон 8: успехов=1 stock=0 заказов=1
+прогон 9: успехов=1 stock=0 заказов=1
+прогон 10: успехов=1 stock=0 заказов=1
+ИТОГ: ЗЕЛЁНЫЙ
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup_stock: alice=1000, bob=1000, товар=60, stock=1 (последний)
+PASS atomic: 10 detailed stock trials
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PASS atomic: missing entities, funds refusal, rollback after write failure
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+setup: alice=100, bob=1000, товар=60, stock=100
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+PASS ck_users_balance_nonnegative: -1 rejected, rollback preserved 100.00, 0 accepted
+PASS ck_products_stock_nonnegative: -1 rejected, rollback preserved 100, 0 accepted
+PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit
+PASS ck_users_balance_nonnegative: -1 rejected, rollback preserved 100.00, 0 accepted
+PASS ck_products_stock_nonnegative: -1 rejected, rollback preserved 100, 0 accepted
+PASS: 40 original + 40 detailed trials, rollback, downgrade/upgrade, CHECK
+
+STDERR:

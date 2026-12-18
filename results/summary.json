@@ -1,0 +1,22 @@
+[
+  {
+    "strategy": "locking",
+    "scenario": "balance",
+    "original_trials_passed": 10
+  },
+  {
+    "strategy": "locking",
+    "scenario": "stock",
+    "original_trials_passed": 10
+  },
+  {
+    "strategy": "atomic",
+    "scenario": "balance",
+    "original_trials_passed": 10
+  },
+  {
+    "strategy": "atomic",
+    "scenario": "stock",
+    "original_trials_passed": 10
+  }
+]

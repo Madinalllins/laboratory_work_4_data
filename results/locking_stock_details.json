@@ -1,0 +1,232 @@
+[
+  {
+    "outcomes": [
+      [
+        1,
+        "ok"
+      ],
+      [
+        2,
+        "OutOfStockError"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "940.00"
+      ],
+      [
+        2,
+        "1000.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  },
+  {
+    "outcomes": [
+      [
+        1,
+        "OutOfStockError"
+      ],
+      [
+        2,
+        "ok"
+      ]
+    ],
+    "balances": [
+      [
+        1,
+        "1000.00"
+      ],
+      [
+        2,
+        "940.00"
+      ]
+    ],
+    "stock": 0
+  }
+]
